@@ -18,7 +18,7 @@ I use my background in technology and project management to turn ideas into work
   The platform generates potential management takeaways from collected articles. I can review, edit and approve the suggestions before they are published.
 
 
-**[tpm-intake-assistant](https://github.com/amir-dev-projects/tpm-intake-assistant/blob/main/README.md)**
+**[TPM Intake Assitant](https://github.com/amir-dev-projects/tpm-intake-assistant/blob/main/README.md)**
 
   TPM Intake Assistant is a lightweight application designed to help Technical Program Managers review and assess incoming project requests.
 
@@ -27,6 +27,19 @@ I use my background in technology and project management to turn ideas into work
   I built this application to make the intake process more structured and consistent. It guides users through a series of questions, identifies missing information and potential blockers, and provides an assessment to help determine the next steps.
 
   The goal is to improve the quality of project intake, reduce unnecessary back-and-forth and help teams make better-informed decisions before committing resources.
+
+
+**[Number Explorers](https://amir-dev-projects.github.io/number-explorers/)**
+
+  A play-based mathematics learning platform designed for children in Kindergarten, Grade 1, and Grade 2.
+
+  The platform goes beyond traditional educational games. It combines structured lessons, interactive mathematical tools, visual explanations, guided exercises, and real-world problem-solving activities to help children develop a deeper understanding of mathematics.
+
+  I designed interactive learning experiences that help children understand math through hands-on activities, visual examples, and practical exercises, gradually building their confidence to solve problems independently.
+
+  The platform covers number sense, addition, subtraction, multiplication, and division through dedicated learning environments, including Addition Island, Subtraction Valley, Multiplication Forest, and Division Kingdom.
+
+  My goal is to make mathematics more understandable, engaging, and accessible while creating a learning experience that children and parents can return to as their understanding develops.
 
 
 **[Clock Learning](https://amir-dev-projects.github.io/clock-learning/)**
