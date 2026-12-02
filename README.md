@@ -29,6 +29,17 @@ I use my background in technology and project management to turn ideas into work
   The goal is to improve the quality of project intake, reduce unnecessary back-and-forth and help teams make better-informed decisions before committing resources.
 
 
+**[YouTube Summarizer](https://github.com/amir-dev-projects/youtube-summarizer/tree/main)**
+
+  YouTube Summarizer is a personal project designed to turn YouTube videos into detailed, structured English notes.
+
+  The idea is to make it easier to understand and revisit useful video content without having to watch the entire video again. The planned experience brings together a video summary, timestamped highlights, key takeaways and a topic-by-topic breakdown.
+
+  I am building it with React, TypeScript and Cloudflare Workers, with AI models used to help organize the video content into clear and useful notes.
+
+  The project is also intended to support exporting notes to Word and Markdown, making it easier to save, organize and reuse what has been learned.
+
+
 **[Number Explorers](https://amir-dev-projects.github.io/number-explorers/)**
 
   A play-based mathematics learning platform designed for children in Kindergarten, Grade 1, and Grade 2.
